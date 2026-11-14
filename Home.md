@@ -5,7 +5,7 @@ Start here to download the lab, prepare a Linux VM, and follow Nova through 15 n
 ## Setup and downloads
 
 - [Download and setup guide](https://github.com/test3457890/CTFcosmolog/blob/main/docs/Setup.md)
-- [Parrot, Kali, Ubuntu, and VirtualBox guide](https://github.com/test3457890/CTFcosmolog/blob/main/docs/Virtual%20Machine.md)
+- [Parrot Security OS, Kali Linux, Docker, and VirtualBox guide](https://github.com/test3457890/CTFcosmolog/blob/main/docs/Virtual%20Machine.md)
 - [Documentation hub](https://github.com/test3457890/CTFcosmolog/blob/main/docs/README.md)
 - [App login and staff-vault instructions](https://github.com/test3457890/CTFcosmolog/blob/main/docs/Access.md)
 - [Player Guide](https://github.com/test3457890/CTFcosmolog/blob/main/Guides/Player%20Guide.md)
@@ -13,9 +13,9 @@ Start here to download the lab, prepare a Linux VM, and follow Nova through 15 n
 
 ## Recommended layouts
 
-For personal practice, use a Parrot Security or Kali VM with Docker inside it. VirtualBox and Docker can be used together. Open the app in the guest browser.
+The primary setup is Parrot Security OS with Docker. Kali Linux with Docker is the alternative. Preinstall the browser, Wireshark/TShark, ExifTool, SQLite tools, and Autopsy/Sleuth Kit directly in the VM before student handoff. CosmoLog runs inside Docker in that VM. VirtualBox and Docker can be used together.
 
-For competition, keep the Docker target on an organizer-controlled VM and give students separate analysis workstations. Giving away an all-in-one VM also gives access to its source and answers.
+For competition, keep the Parrot/Kali Docker target on an organizer-controlled VM and give students separate analysis workstations. Giving away an all-in-one VM also gives access to its source and answers.
 
 ## Quick start on a prepared VM
 
