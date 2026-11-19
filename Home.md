@@ -19,6 +19,8 @@ For competition, keep the Parrot/Kali Docker target on an organizer-controlled V
 
 ## Quick start on a prepared VM
 
+Run CosmoLog in an isolated training VM or on a private event network you control. The supplied Docker Compose file publishes port 3000 on the VM. Keep the lab off public networks.
+
 ```sh
 git clone https://github.com/test3457890/CTFcosmolog.git
 cd CTFcosmolog
